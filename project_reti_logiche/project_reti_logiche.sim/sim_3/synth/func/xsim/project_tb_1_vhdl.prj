@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"project_tb_1_func_synth.vhd" \
+"../../../../../../TB3/test_bench.vhd" \
+
+# Do not sort compile order
+nosort

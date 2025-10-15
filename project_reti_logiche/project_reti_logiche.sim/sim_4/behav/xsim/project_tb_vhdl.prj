@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_reti_logiche.srcs/sources_1/new/Progetto.vhd" \
+"../../../../../TB4/maxDimOneRun.vhd" \
+
+# Do not sort compile order
+nosort

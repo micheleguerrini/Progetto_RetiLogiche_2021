@@ -1,0 +1,5 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Failure:  Simulation Ended! TEST PASSATO 
+Time: 103022600 ps  Iteration: 0  Process: /project_tb/test  File: D:/Progetto Reti/TB5/test_finale.vhd
+$finish called at time : 103022600 ps : File "D:/Progetto Reti/TB5/test_finale.vhd" Line 1147
